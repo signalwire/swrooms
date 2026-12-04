@@ -14,7 +14,7 @@
   },
   "dependencies": {
     "@signalwire/realtime-api": "^3.0.0-beta.2",
-    "axios": "^0.21.1",
+    "axios": "^0.34.0",
     "body-parser": "^1.18.3",
     "cors": "^2.8.5",
     "dotenv": "^10.0.0",
